@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<!-- ============================================================
+TROCAR: pontos de troca rápida deste template
+1. Nome do escritório: buscar "Andrade" (title, meta, topo, hero, sobre, rodapé e WhatsApp).
+2. WhatsApp: buscar "5511994794687" e conferir TODOS (links wa.me e ?text=).
+3. Cor da marca: variável --cor-marca no :root (uma troca só).
+4. Todos os [PLACEHOLDER: ...]: depoimentos, foto do escritório (se quiser
+   substituir a logo na seção Sobre), horário, e-mail, Instagram, OAB/SP e CNPJ.
+============================================================ -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Direito Trabalhista e Direito dos Autistas em Itapevi | Andrade &amp; Maciel Advocacia</title>
+<meta name="description" content="Andrade &amp; Maciel Advocacia em Itapevi. Especialistas em Direito Trabalhista e Direito dos Autistas, com atuação Cível, Imobiliária, Previdenciária e Administrativa.">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Andrade &amp; Maciel Advocacia | Trabalhista e Direito dos Autistas em Itapevi">
+<meta property="og:description" content="Atendimento humanizado e linguagem acessível em Itapevi. Fale pelo WhatsApp e tire sua dúvida jurídica.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<!-- Descomentar ao publicar com a URL final:
+<link rel="canonical" href="https://SEU-DOMINIO.com.br/">
+<meta property="og:url" content="https://SEU-DOMINIO.com.br/">
+<meta property="og:image" content="https://SEU-DOMINIO.com.br/logo.png">
+-->
+<meta name="theme-color" content="#0F253D">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230F253D'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Ubuntu, sans-serif' font-weight='700' font-size='28' fill='%23ffffff'%3EAM%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LegalService",
+  "name": "Andrade & Maciel Advocacia",
+  "telephone": "+55-11-99479-4687",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Avenida Carolina de Abreu Paulino, 51, Vila São Francisco",
+    "addressLocality": "Itapevi",
+    "addressRegion": "SP",
+    "postalCode": "06654-140",
+    "addressCountry": "BR"
+  },
+  "areaServed": {
+    "@type": "City",
+    "name": "Itapevi"
+  }
+}
+</script>
+<!-- Fallback sem JS: marca o html como "js" o quanto antes; o estado escondido da animação só vale sob html.js -->
+<script>document.documentElement.className+=" js";</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cor-marca: #0F253D;          /* Azul-marinho extraído da identidade visual */
+    --cor-marca-clara: #244569;    /* Tom mais claro da mesma cor, para gradientes */
+    --cor-marca-escura: #091829;   /* Tom mais escuro, para hover e rodapé */
+    --texto: #1a1a1a;
+    --texto-suave: #475569;        /* Contraste > 7:1 sobre branco */
+    --texto-sobre-marca: #ffffff;
+    --texto-suave-sobre-marca: #CBD5E1; /* Contraste > 10:1 sobre a cor de marca */
+    --fundo: #ffffff;
+    --fundo-alt: #F4F6F9;
+    --borda: #DCE3EC;
+    --whatsapp: #128C7E;
+    --raio: 8px;
+    --largura-max: 1120px;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+
+  body {
+    font-family: 'Ubuntu', system-ui, -apple-system, sans-serif;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    color: var(--texto);
+    background: var(--fundo);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container {
+    max-width: var(--largura-max);
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  section { padding: 80px 0; scroll-margin-top: 88px; }
+  @media (max-width: 720px) {
+    section { padding: 48px 0; }
+  }
+
+  h1, h2, h3 { line-height: 1.2; color: var(--texto); }
+  h1 { font-size: clamp(2rem, 5vw, 3.5rem); font-weight: 700; letter-spacing: -0.02em; }
+  h2 { font-size: clamp(1.5rem, 3.5vw, 2.25rem); font-weight: 700; letter-spacing: -0.01em; }
+  h3 { font-size: 1.1875rem; font-weight: 500; }
+
+  p { color: var(--texto-suave); }
+
+  a:focus-visible,
+  button:focus-visible {
+    outline: 3px solid var(--cor-marca);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+  header a:focus-visible,
+  .fundo-marca a:focus-visible,
+  footer a:focus-visible,
+  .btn-flutuante:focus-visible {
+    outline-color: #ffffff;
+  }
+
+  .pular-conteudo {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    background: var(--cor-marca);
+    color: #fff;
+    padding: 12px 20px;
+    z-index: 200;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .pular-conteudo:focus { left: 0; }
+
+  /* ============================================================
+     ANIMAÇÃO DE ENTRADA
+     - Anima SÓ transform e opacity (roda a 60fps, sem layout shift).
+     - Estado escondido só existe sob html.js: sem JS, nada fica invisível.
+     - Blocos abaixo do hero recebem a classe "visivel" via IntersectionObserver.
+     - Hero anima no load (classe "carregado" no body via JS).
+     - Stagger por --i (índice do item na seção), 80ms entre itens.
+     ============================================================ */
+  html.js .anima {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity .6s cubic-bezier(0.16, 1, 0.3, 1), transform .6s cubic-bezier(0.16, 1, 0.3, 1);
+    transition-delay: calc(var(--i, 0) * 80ms);
+    will-change: opacity, transform;
+  }
+  html.js .anima.visivel {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  html.js .hero .anima {
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity .55s cubic-bezier(0.16, 1, 0.3, 1), transform .55s cubic-bezier(0.16, 1, 0.3, 1);
+    transition-delay: calc(var(--i, 0) * 90ms);
+  }
+  html.js body.carregado .hero .anima {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html.js .anima,
+    html.js .hero .anima,
+    html.js body.carregado .hero .anima {
+      opacity: 1 !important;
+      transform: none !important;
+      transition: none !important;
+    }
+  }
+
+  /* ===== Topo ===== */
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--cor-marca);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  }
+  .topo-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    min-height: 76px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+  }
+  .logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 44px;
+    text-decoration: none;
+    color: var(--texto-sobre-marca);
+    font-weight: 700;
+    font-size: 1.0625rem;
+    letter-spacing: -0.01em;
+  }
+  .logo img {
+    display: block;
+    width: 56px;
+    height: 56px;
+    object-fit: cover;
+    border-radius: 6px;
+    flex-shrink: 0;
+  }
+  .logo span small {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 400;
+    color: var(--texto-suave-sobre-marca);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 48px;
+    padding: 12px 24px;
+    border-radius: var(--raio);
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 500;
+    text-decoration: none;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18); }
+  @media (prefers-reduced-motion: reduce) {
+    .btn:hover { transform: none; box-shadow: none; }
+  }
+  .btn-primario {
+    background: var(--cor-marca);
+    color: var(--texto-sobre-marca);
+  }
+  .btn-primario:hover { background: var(--cor-marca-escura); }
+  .btn-secundario {
+    background: transparent;
+    color: var(--cor-marca);
+    border-color: var(--cor-marca);
+  }
+  .btn-secundario:hover { background: var(--fundo-alt); }
+  .btn-claro {
+    background: #ffffff;
+    color: var(--cor-marca);
+  }
+  .btn-claro:hover { background: var(--fundo-alt); }
+  .btn svg { flex-shrink: 0; }
+
+  @media (max-width: 480px) {
+    .topo-inner .btn { padding: 10px 14px; font-size: 0.9375rem; }
+    .logo span small { display: none; }
+    .logo img { width: 44px; height: 44px; }
+  }
+
+  /* ===== Hero ===== */
+  .hero { padding: 96px 0; }
+  @media (max-width: 720px) { .hero { padding: 56px 0; } }
+  .hero-inner { max-width: 820px; }
+  .selo {
+    display: inline-block;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--cor-marca);
+    border: 1px solid var(--borda);
+    border-radius: 999px;
+    padding: 6px 14px;
+    margin-bottom: 24px;
+  }
+  .hero p.apoio {
+    font-size: 1.1875rem;
+    margin: 24px 0 40px;
+    max-width: 660px;
+  }
+  .hero-ctas { display: flex; flex-wrap: wrap; gap: 16px; }
+  .hero-nota {
+    margin-top: 28px;
+    font-size: 0.9375rem;
+    color: var(--texto-suave);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .hero-nota svg { color: var(--cor-marca); flex-shrink: 0; }
+
+  /* ===== Seções ===== */
+  .secao-cabeca { max-width: 680px; margin-bottom: 48px; }
+  .secao-cabeca .rotulo {
+    display: block;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--cor-marca);
+    margin-bottom: 12px;
+  }
+  .secao-cabeca p { margin-top: 16px; }
+
+  .fundo-alt { background: var(--fundo-alt); }
+
+  /* ===== Áreas de atuação ===== */
+  .grade-areas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+  }
+  .card {
+    background: var(--fundo);
+    border: 1px solid var(--borda);
+    border-radius: var(--raio);
+    padding: 32px 28px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .card:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08); }
+  @media (prefers-reduced-motion: reduce) {
+    .card:hover { transform: none; box-shadow: none; }
+  }
+  .card .icone {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: var(--raio);
+    background: var(--fundo-alt);
+    color: var(--cor-marca);
+    margin-bottom: 20px;
+  }
+  .fundo-alt .card .icone { background: #E4EAF2; }
+  .card h3 { margin-bottom: 8px; }
+  .card p { font-size: 0.9375rem; }
+
+  /* ===== Como funciona ===== */
+  .grade-passos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 32px;
+  }
+  .passo { position: relative; }
+  .passo .numero {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--cor-marca);
+    color: var(--texto-sobre-marca);
+    font-weight: 700;
+    font-size: 1.125rem;
+    margin-bottom: 20px;
+  }
+  .passo h3 { margin-bottom: 8px; }
+  .passo p { font-size: 0.9375rem; }
+  .passos-cta { margin-top: 48px; }
+
+  /* ===== Depoimentos ===== */
+  .grade-depoimentos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+  }
+  .depoimento {
+    background: var(--fundo);
+    border: 1px solid var(--borda);
+    border-radius: var(--raio);
+    padding: 32px 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .depoimento:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08); }
+  @media (prefers-reduced-motion: reduce) {
+    .depoimento:hover { transform: none; box-shadow: none; }
+  }
+  .depoimento .aspas {
+    color: var(--cor-marca);
+    font-size: 2.5rem;
+    font-weight: 700;
+    line-height: 1;
+  }
+  .depoimento blockquote p {
+    font-style: italic;
+    font-size: 0.9375rem;
+  }
+  .depoimento footer {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--texto);
+    border: 0;
+    background: none;
+  }
+
+  /* ===== Sobre ===== */
+  .sobre-grade {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 56px;
+    align-items: center;
+  }
+  @media (max-width: 860px) {
+    .sobre-grade { grid-template-columns: 1fr; gap: 40px; }
+  }
+  .sobre-texto p { margin-bottom: 16px; }
+  .sobre-texto p:last-child { margin-bottom: 0; }
+  .sobre-marca {
+    background: var(--cor-marca);
+    border-radius: var(--raio);
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .sobre-marca img {
+    display: block;
+    width: 100%;
+    max-width: 340px;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+  }
+
+  /* ===== Localização ===== */
+  .fundo-marca {
+    background: var(--cor-marca);
+  }
+  .fundo-marca h2 { color: var(--texto-sobre-marca); }
+  .fundo-marca p { color: var(--texto-suave-sobre-marca); }
+  .fundo-marca .rotulo { color: var(--texto-suave-sobre-marca); }
+  .local-grade {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    align-items: start;
+  }
+  @media (max-width: 860px) {
+    .local-grade { grid-template-columns: 1fr; gap: 32px; }
+  }
+  .local-item {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 24px;
+  }
+  .local-item svg { color: var(--texto-suave-sobre-marca); flex-shrink: 0; margin-top: 4px; }
+  .local-item strong {
+    display: block;
+    color: var(--texto-sobre-marca);
+    font-weight: 500;
+    margin-bottom: 2px;
+  }
+  .local-item p { font-size: 0.9375rem; }
+  .link-maps {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    color: var(--texto-sobre-marca);
+    font-weight: 500;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .local-cta {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: var(--raio);
+    padding: 32px 28px;
+  }
+  .local-cta h3 { color: var(--texto-sobre-marca); margin-bottom: 8px; }
+  .local-cta p { margin-bottom: 24px; font-size: 0.9375rem; }
+
+  /* ===== Rodapé ===== */
+  .rodape {
+    background: var(--cor-marca-escura);
+    padding: 64px 0 32px;
+  }
+  .rodape-grade {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 48px;
+  }
+  @media (max-width: 720px) {
+    .rodape-grade { grid-template-columns: 1fr; gap: 32px; }
+  }
+  .rodape .marca {
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 1.125rem;
+    margin-bottom: 8px;
+  }
+  .rodape p { color: var(--texto-suave-sobre-marca); font-size: 0.9375rem; }
+  .rodape h3 {
+    color: #ffffff;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+  .rodape ul { list-style: none; }
+  .rodape ul a,
+  .rodape ul .texto-contato {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--texto-suave-sobre-marca);
+    text-decoration: none;
+    font-size: 0.9375rem;
+  }
+  .rodape ul a:hover { color: #ffffff; text-decoration: underline; }
+  .rodape-legal {
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    padding-top: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .rodape-legal p { font-size: 0.8125rem; }
+
+  /* ===== Botão flutuante de WhatsApp ===== */
+  .btn-flutuante {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 150;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: var(--whatsapp);
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
+    transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .btn-flutuante:hover { background: #0E6F64; transform: translateY(-2px); box-shadow: 0 10px 24px rgba(0, 0, 0, 0.3); }
+  @media (prefers-reduced-motion: reduce) {
+    .btn-flutuante:hover { transform: none; }
+  }
+</style>
+</head>
+<body>
+
+<a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+
+<header>
+  <div class="container topo-inner">
+    <a class="logo" href="#conteudo" aria-label="Andrade e Maciel Advocacia, voltar ao início da página">
+      <img src="logo.png" alt="" width="640" height="640" aria-hidden="true">
+      <span>Andrade &amp; Maciel<small>Advocacia</small></span>
+    </a>
+    <a class="btn btn-claro" href="https://wa.me/5511994794687?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Andrade%20%26%20Maciel%20Advocacia%20e%20gostaria%20de%20tirar%20uma%20d%C3%BAvida%20jur%C3%ADdica." target="_blank" rel="noopener noreferrer">
+      Falar com um advogado
+    </a>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" aria-labelledby="titulo-hero">
+    <div class="container hero-inner">
+      <span class="selo anima" style="--i:0">Vila São Francisco, Itapevi</span>
+      <h1 id="titulo-hero" class="anima" style="--i:1">Especialistas em Direito Trabalhista e Direito dos Autistas em Itapevi.</h1>
+      <p class="apoio anima" style="--i:2">Atendimento humanizado, linguagem acessível e dedicação em cada caso. Explique sua situação pelo WhatsApp e receba orientação clara sobre seus direitos.</p>
+      <div class="hero-ctas anima" style="--i:3">
+        <a class="btn btn-primario" href="https://wa.me/5511994794687?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Andrade%20%26%20Maciel%20Advocacia%20e%20gostaria%20de%20tirar%20uma%20d%C3%BAvida%20jur%C3%ADdica." target="_blank" rel="noopener noreferrer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.6A8.5 8.5 0 1 1 21 11.5z"/>
+          </svg>
+          Tirar dúvida no WhatsApp
+        </a>
+        <a class="btn btn-secundario" href="#areas">Ver áreas de atuação</a>
+      </div>
+      <p class="hero-nota anima" style="--i:4">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="M20 6L9 17l-5-5"/>
+        </svg>
+        Atendimento presencial na Vila São Francisco, Itapevi, e online pelo WhatsApp.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== Áreas de atuação ===== -->
+  <section id="areas" class="fundo-alt" aria-labelledby="titulo-areas">
+    <div class="container">
+      <div class="secao-cabeca">
+        <span class="rotulo anima" style="--i:0">Áreas de atuação</span>
+        <h2 id="titulo-areas" class="anima" style="--i:1">Em que podemos orientar você</h2>
+        <p class="anima" style="--i:2">Especialistas em Direito Trabalhista e Direito dos Autistas, com atuação também nas áreas Cível, Imobiliária, Previdenciária e Administrativa.</p>
+      </div>
+      <div class="grade-areas">
+        <article class="card anima" style="--i:0">
+          <span class="icone">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <rect x="3" y="7" width="18" height="13" rx="2"/>
+              <path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/>
+              <path d="M3 12h18"/>
+            </svg>
+          </span>
+          <h3>Direito Trabalhista</h3>
+          <p>Verbas rescisórias, jornada de trabalho, reconhecimento de vínculo e orientação para empregados e empregadores.</p>
+        </article>
+        <article class="card anima" style="--i:1">
+          <span class="icone">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/>
+            </svg>
+          </span>
+          <h3>Direito dos Autistas</h3>
+          <p>Cobertura de terapias pelo plano de saúde, inclusão escolar, BPC/LOAS e garantia de direitos da pessoa com TEA.</p>
+        </article>
+        <article class="card anima" style="--i:2">
+          <span class="icone">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/>
+              <path d="M14 3v5h5"/>
+              <path d="M9 13h6"/>
+              <path d="M9 17h6"/>
+            </svg>
+          </span>
+          <h3>Direito Cível</h3>
+          <p>Contratos, cobranças, indenizações, direito de família e resolução de conflitos do dia a dia.</p>
+        </article>
+        <article class="card anima" style="--i:3">
+          <span class="icone">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M3 11l9-8 9 8"/>
+              <path d="M5 9.5V21h14V9.5"/>
+              <path d="M10 21v-6h4v6"/>
+            </svg>
+          </span>
+          <h3>Direito Imobiliário</h3>
+          <p>Contratos de compra e venda, locação, regularização de imóveis, posse e usucapião.</p>
+        </article>
+        <article class="card anima" style="--i:4">
+          <span class="icone">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <circle cx="12" cy="12" r="9"/>
+              <path d="M12 7v5l3 2"/>
+            </svg>
+          </span>
+          <h3>Direito Previdenciário</h3>
+          <p>Aposentadorias, auxílios por incapacidade, pensões, BPC/LOAS e revisões junto ao INSS.</p>
+        </article>
+        <article class="card anima" style="--i:5">
+          <span class="icone">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <rect x="4" y="3" width="16" height="18" rx="1"/>
+              <path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/>
+              <path d="M10 21v-3h4v3"/>
+            </svg>
+          </span>
+          <h3>Direito Administrativo</h3>
+          <p>Defesa de servidores públicos, processos administrativos disciplinares, concursos e demandas contra o poder público.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Como funciona ===== -->
+  <section id="como-funciona" aria-labelledby="titulo-como-funciona">
+    <div class="container">
+      <div class="secao-cabeca">
+        <span class="rotulo anima" style="--i:0">Como funciona</span>
+        <h2 id="titulo-como-funciona" class="anima" style="--i:1">Do primeiro contato à estratégia do caso</h2>
+        <p class="anima" style="--i:2">Um caminho simples, em três passos, para você saber exatamente onde está e o que vem depois.</p>
+      </div>
+      <div class="grade-passos">
+        <div class="passo anima" style="--i:0">
+          <span class="numero" aria-hidden="true">1</span>
+          <h3>Escuta humanizada</h3>
+          <p>Você explica o que está acontecendo pelo WhatsApp ou presencialmente, em linguagem acessível e sem juridiquês.</p>
+        </div>
+        <div class="passo anima" style="--i:1">
+          <span class="numero" aria-hidden="true">2</span>
+          <h3>Análise do caso</h3>
+          <p>Nossa equipe avalia os documentos, os prazos e o contexto antes de indicar qualquer caminho jurídico.</p>
+        </div>
+        <div class="passo anima" style="--i:2">
+          <span class="numero" aria-hidden="true">3</span>
+          <h3>Estratégia clara</h3>
+          <p>Você recebe uma explicação objetiva das opções disponíveis e decide, com orientação, qual é o próximo passo.</p>
+        </div>
+      </div>
+      <div class="passos-cta anima" style="--i:3">
+        <a class="btn btn-primario" href="https://wa.me/5511994794687?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Andrade%20%26%20Maciel%20Advocacia%20e%20gostaria%20de%20tirar%20uma%20d%C3%BAvida%20jur%C3%ADdica." target="_blank" rel="noopener noreferrer">Tire sua dúvida no WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Depoimentos ===== -->
+  <section id="depoimentos" class="fundo-alt" aria-labelledby="titulo-depoimentos">
+    <div class="container">
+      <div class="secao-cabeca">
+        <span class="rotulo anima" style="--i:0">Depoimentos</span>
+        <h2 id="titulo-depoimentos" class="anima" style="--i:1">O que dizem clientes atendidos</h2>
+      </div>
+      <div class="grade-depoimentos">
+        <article class="depoimento anima" style="--i:0">
+          <span class="aspas" aria-hidden="true">&ldquo;</span>
+          <blockquote>
+            <p>[PLACEHOLDER: trocar por depoimento real]</p>
+          </blockquote>
+          <footer>[PLACEHOLDER: nome do cliente]</footer>
+        </article>
+        <article class="depoimento anima" style="--i:1">
+          <span class="aspas" aria-hidden="true">&ldquo;</span>
+          <blockquote>
+            <p>[PLACEHOLDER: trocar por depoimento real]</p>
+          </blockquote>
+          <footer>[PLACEHOLDER: nome do cliente]</footer>
+        </article>
+        <article class="depoimento anima" style="--i:2">
+          <span class="aspas" aria-hidden="true">&ldquo;</span>
+          <blockquote>
+            <p>[PLACEHOLDER: trocar por depoimento real]</p>
+          </blockquote>
+          <footer>[PLACEHOLDER: nome do cliente]</footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Sobre ===== -->
+  <section id="sobre" aria-labelledby="titulo-sobre">
+    <div class="container sobre-grade">
+      <div class="sobre-texto">
+        <div class="secao-cabeca" style="margin-bottom: 24px;">
+          <span class="rotulo anima" style="--i:0">Sobre o escritório</span>
+          <h2 id="titulo-sobre" class="anima" style="--i:1">Andrade &amp; Maciel Advocacia</h2>
+        </div>
+        <p class="anima" style="--i:2">Atendemos em Itapevi com atuação especializada em Direito Trabalhista e Direito dos Autistas, além de suporte completo nas áreas Cível, Imobiliária, Previdenciária e Administrativa.</p>
+        <p class="anima" style="--i:3">Nosso compromisso é oferecer um atendimento humanizado e transparente, traduzindo o direito para uma linguagem acessível para que você acompanhe cada etapa com segurança.</p>
+        <p class="anima" style="--i:4">Na primeira conversa, ouvimos sua necessidade com atenção e apresentamos o que a lei prevê para o seu caso.</p>
+      </div>
+      <div class="sobre-marca anima" style="--i:5">
+        <img src="logo.png" alt="Logo Andrade e Maciel Advocacia e Consultoria Jurídica" width="640" height="640" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Localização e horário ===== -->
+  <section id="localizacao" class="fundo-marca" aria-labelledby="titulo-localizacao">
+    <div class="container">
+      <div class="secao-cabeca">
+        <span class="rotulo anima" style="--i:0">Localização e horário</span>
+        <h2 id="titulo-localizacao" class="anima" style="--i:1">Onde nos encontrar</h2>
+      </div>
+      <div class="local-grade">
+        <div class="anima" style="--i:0">
+          <div class="local-item">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M12 21s7-5.1 7-11a7 7 0 1 0-14 0c0 5.9 7 11 7 11z"/>
+              <circle cx="12" cy="10" r="2.5"/>
+            </svg>
+            <div>
+              <strong>Endereço</strong>
+              <p>Avenida Carolina de Abreu Paulino, 51, Vila São Francisco, Itapevi, SP, CEP 06654-140</p>
+              <a class="link-maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Carolina+de+Abreu+Paulino+51+Vila+Sao+Francisco+Itapevi+SP+06654-140" target="_blank" rel="noopener noreferrer">Ver no Google Maps</a>
+            </div>
+          </div>
+          <div class="local-item">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <circle cx="12" cy="12" r="9"/>
+              <path d="M12 7v5l3 2"/>
+            </svg>
+            <div>
+              <strong>Horário de atendimento</strong>
+              <p>[PLACEHOLDER: horário de atendimento, ex: segunda a sexta, das 9h às 18h]</p>
+            </div>
+          </div>
+        </div>
+        <div class="local-cta anima" style="--i:1">
+          <h3>Prefere começar por uma mensagem?</h3>
+          <p>Escreva no WhatsApp contando, em poucas linhas, o que está acontecendo. Nossa equipe responde no horário de atendimento.</p>
+          <a class="btn btn-claro" href="https://wa.me/5511994794687?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Andrade%20%26%20Maciel%20Advocacia%20e%20gostaria%20de%20tirar%20uma%20d%C3%BAvida%20jur%C3%ADdica." target="_blank" rel="noopener noreferrer">Fale com um advogado</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== Rodapé ===== -->
+<footer class="rodape">
+  <div class="container">
+    <div class="rodape-grade">
+      <div>
+        <p class="marca">Andrade &amp; Maciel Advocacia</p>
+        <p>Direito Trabalhista, Direito dos Autistas, Cível, Imobiliário, Previdenciário e Administrativo em Itapevi, SP.</p>
+      </div>
+      <div>
+        <h3>Contato</h3>
+        <ul>
+          <li><a href="https://wa.me/5511994794687?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Andrade%20%26%20Maciel%20Advocacia%20e%20gostaria%20de%20tirar%20uma%20d%C3%BAvida%20jur%C3%ADdica." target="_blank" rel="noopener noreferrer">WhatsApp: (11) 99479-4687</a></li>
+          <li><span class="texto-contato">E-mail: [PLACEHOLDER: e-mail do escritório]</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Redes</h3>
+        <ul>
+          <li><span class="texto-contato">Instagram: [PLACEHOLDER: link do Instagram]</span></li>
+          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Carolina+de+Abreu+Paulino+51+Vila+Sao+Francisco+Itapevi+SP+06654-140" target="_blank" rel="noopener noreferrer">Google Maps</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="rodape-legal">
+      <p>Andrade &amp; Maciel Advocacia. OAB/SP [PLACEHOLDER: número de registro]. CNPJ [PLACEHOLDER: CNPJ].</p>
+      <p>Conteúdo de caráter informativo. Este site não promete resultado e não substitui a consulta com um advogado.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== Botão flutuante de WhatsApp ===== -->
+<a class="btn-flutuante" href="https://wa.me/5511994794687?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Andrade%20%26%20Maciel%20Advocacia%20e%20gostaria%20de%20tirar%20uma%20d%C3%BAvida%20jur%C3%ADdica." target="_blank" rel="noopener noreferrer" aria-label="Tirar dúvida no WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+    <path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.6A8.5 8.5 0 1 1 21 11.5z"/>
+    <path d="M8.5 9.5c0 4 2.5 6 5.5 6.5l1.5-1.5-2-1.5-1 .5c-1-.5-1.8-1.3-2.2-2.3l.7-1.2-1.5-2z"/>
+  </svg>
+</a>
+
+<script>
+  // Animação de entrada, sem biblioteca. Só transform/opacity, zero layout shift.
+  (function(){
+    var reduz = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    requestAnimationFrame(function(){
+      requestAnimationFrame(function(){
+        document.body.classList.add('carregado');
+      });
+    });
+
+    if(reduz){
+      var todos = document.querySelectorAll('.anima');
+      for(var i=0;i<todos.length;i++){ todos[i].classList.add('visivel'); }
+      return;
+    }
+
+    var alvos = document.querySelectorAll('main section:not(.hero) .anima, .rodape .anima');
+    if(!('IntersectionObserver' in window)){
+      for(var j=0;j<alvos.length;j++){ alvos[j].classList.add('visivel'); }
+      return;
+    }
+    var obs = new IntersectionObserver(function(entradas, observador){
+      entradas.forEach(function(e){
+        if(e.isIntersecting){
+          e.target.classList.add('visivel');
+          observador.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -8% 0px' });
+    for(var k=0;k<alvos.length;k++){ obs.observe(alvos[k]); }
+  })();
+</script>
+
+</body>
+</html>
